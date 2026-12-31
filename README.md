@@ -1,3 +1,5 @@
+![Life Wrapped — illustrated Rick Rubin cover](https://repository-images.githubusercontent.com/1519506709/24d30f5a-15e9-4b6a-83fd-8da37d1775ce)
+
 # Life Wrapped
 
 **Your year in review. The highs, the lows, and everything in between.**
