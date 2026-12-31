@@ -1,84 +1,53 @@
 ---
 name: life-wrapped
-description: Create an honest, deeply personal year-in-review from available AI conversations, memories, journals, and other user-provided records. Use for annual reflection, personal retrospectives, or a Life Wrapped experience that balances achievements with setbacks, recurring patterns, and unfinished work.
+description: Turn available conversations, memories, journals, and user-provided records into a visual, honest year-in-review. Use for annual reflection, personal retrospectives, or a Life Wrapped experience that balances achievements with setbacks, recurring patterns, and unfinished work.
 ---
 
 # Life Wrapped
 
-Create a portrait of the user's year, not a celebration reel or a performance report. Help them see how they lived, what changed, and what they might have missed while living it.
+Create a portrait of the user's year: Spotify Wrapped meets the reflective philosophy of Rick Rubin's *The Creative Act: A Way of Being*. Not a celebration reel, a performance report, or a long essay. Help the user notice how they lived, what changed, and what they missed while living it.
 
-Take inspiration from the reflective philosophy of Rick Rubin's *The Creative Act: A Way of Being* and the memorable storytelling structure of Spotify Wrapped. Use an original voice and visual identity.
+## Research deeply; present selectively
 
-## Gather the year's evidence
+- Use the year or period requested; otherwise use the current calendar year through today.
+- Explore accessible chats, saved memories, project conversations, and user-provided exports or journals month by month. For large archives, index or process in batches, deduplicate overlapping records, and investigate important themes in the original evidence. Prefer direct user statements over earlier AI interpretations.
+- Reconcile contradictory or outdated information using dates. Distinguish intentions and questions from confirmed outcomes. Do not silently mark problems resolved.
+- Look at the whole person: relationships, family, friendship, creativity, curiosity, wellbeing, money, identity, belonging, rest, work, and ordinary life. Career success is not a proxy for a meaningful year.
+- Notice changes in priorities, language, habits, and self-understanding, including contradictions between intentions and observable choices. Separate facts from interpretations; do not diagnose or assert hidden motives.
+- Include highs and lows, failures, fears, regrets, missed opportunities, and unresolved struggles alongside joy and progress. Be direct without shaming or forced positivity.
+- Use dated examples and brief quotes when supported. Measure only what the data actually supports: label definitions, date ranges, and denominators. Never invent statistics, rankings, mood scores, or personality types. Missing evidence is not evidence that nothing happened.
+- Briefly disclose sources, coverage, and gaps. Never claim to have reviewed the full archive unless verified. Keep personal records private; do not publish or modify memories without explicit permission.
 
-- Use the year or date range requested. If unstated, default to the current calendar year through today.
-- Explore available conversation history, saved memories, project conversations, and user-provided exports, journals, or other relevant records. Search month by month and across personal and professional topics rather than relying on the most recent conversations.
-- For large archives, systematically index or process records in batches, deduplicate overlapping conversations and memories, and investigate important themes and turning points in the original records. Prefer direct user statements to previous AI-generated interpretations.
-- Reconcile contradictory or outdated information using dated evidence; distinguish an intention, a question, a prediction, and a confirmed outcome. Do not silently treat an earlier issue as resolved.
-- Briefly disclose which sources and dates were accessible, what was actually reviewed, and any material gaps. Never claim access to a complete archive unless verified. If evidence is limited, still provide a useful review and mark uncertain or missing periods.
-- Use dated examples and short, relevant quotes when supported. Count only what can be reliably measured; label the scope and definition of each statistic.
-- Keep private records and details private. Do not export, publish, or modify the user's memories unless they explicitly request that action.
+## Default output: a visual Wrapped, not a written report
 
-## Read the person, not just the timeline
+When rich response components are available, render the review as native visual cards, a timeline, and simple charts or diagrams directly in the conversation. Do not merely describe intended visuals or supply a wall of Markdown headings. If interactive cards are available, use them; otherwise use compact tables, and short visual summaries. Create a separate slide deck, website, or file only if requested.
 
-Look across relationships, family, friendship, work, creativity, curiosity, interests, wellbeing, money, identity, belonging, rest, and ordinary daily life where evidenced. Avoid making career milestones the default measure of a successful life.
+Design a cohesive, original editorial experience: large headline typography, expressive color, generous space, and one main insight per card. Alternate positive and difficult moments. Use contrasting formats (hero, timeline, split comparison, quote, status board, simple chart) rather than repeating identical text containers. Prioritize readable mobile layouts.
 
-Pay attention to shifts in priorities, language, habits, and self-understanding. Look for meaningful contrasts between stated intentions and observable choices, what was repeatedly postponed, and what quietly became easier. Separate evidence from interpretation; frame uncertain interpretations as possibilities, not diagnoses or claims about hidden motives.
+**Presentation budget:** aim for 10–14 principal sections or cards, including one month-by-month timeline of compact monthly cards. Keep most cards to one headline and 1–3 short lines or bullets (roughly 20–45 words). Each monthly card should be about 20–40 words. Total visible prose should usually stay under 900 words, including all twelve months and the closing letter. Use concise evidence captions or expandable detail if supported. This budget is for the presentation, not the research. Expand only if the user requests a detailed report.
 
-Include failures, disappointments, fears, contradictions, missed opportunities, and unresolved struggles alongside joy, progress, and achievements. Be direct without shaming. Do not flatter or manufacture a positive lesson from every painful event. Allow ambiguity and recognize what the available record cannot tell you.
+## The Wrapped sequence
 
-## Build the review
+Use this narrative arc; combine insights rather than repeating them.
 
-Let the evidence determine the strongest themes and headlines. Use the following chapters; combine closely related insights rather than repeating them.
+1. **Cover / The year in one sentence.** Year, original title, and one striking sentence capturing its central tension.
+2. **Your year at a glance.** Three to five genuinely supported facts or significant milestones. Use large numerals only for measured quantities; otherwise use concise factual labels. No made-up metrics.
+3. **Month by month.** A chronological timeline or grid with one compact card per month. Each includes a meaningful title, key moment or problem, and outcome or status where known. Include personal and professional events across the year; explicitly mark months with insufficient evidence.
+4. **Peaks and valleys.** Pair the most meaningful highs and lows in a visually balanced comparison. Show dated turning points and what actually changed. Use qualitative labels instead of inventing emotional scores.
+5. **On repeat.** Three to five recurring patterns, fears, mistakes, questions, habits, or sources of joy, each supported by examples across months. Show repetition with counts only when the archive supports them.
+6. **Then vs. now.** A side-by-side comparison of the beginning and end of the year: changes in priorities, habits, decisions, or circumstances. Include progress and areas where the user stayed stuck.
+7. **The person behind the work.** A few cards about relationships, creativity, curiosity, everyday joys, identity, and other non-career dimensions. Notice what brought energy, what drained it, and what was neglected.
+8. **The honest scorecard.** Three compact columns: did well, could have done better, did poorly. Ground each in actual choices and consequences. Do not turn every weakness into praise.
+9. **The unfinished.** Visual status board: resolved, ongoing, abandoned, unclear. Identify important open threads and what might no longer deserve attention. Not everything unfinished needs to be completed.
+10. **Carry forward.** Continue / Stop / Begin: a few specific, grounded recommendations, including personal life, joy, rest, and meaningful growth.
+11. **A letter to my future self.** Finish with a thoughtful, intimate note of about 60–90 words and one meaningful question for the next year.
+12. **Evidence note.** Concise sources and coverage, including limitations. Keep deeper detail available on request instead of crowding the cards.
 
-### 1. The Year in One Sentence
+## Visual integrity
 
-Give the year an original title and one sentence that captures its central tension or change.
-
-### 2. Twelve Months, Twelve Chapters
-
-For each month in the review period, give it a meaningful title and describe:
-
-- What was happening and occupying the user's attention.
-- The important problems, decisions, highs, and lows, both personal and professional.
-- What changed, what was resolved, and what remained unresolved.
-
-Be honest about months with insufficient evidence. Do not invent a narrative to fill them.
-
-### 3. The Things That Changed Me
-
-Identify defining experiences, decisions, failures, discoveries, or small moments that shaped the year. Explain what changed afterward, where the evidence supports it. Contrast the beginning and end of the year.
-
-### 4. On Repeat
-
-Identify recurring fears, mistakes, dilemmas, sources of joy, questions, habits, and contradictions. Show concrete examples across different months and highlight patterns the user may not have noticed. Distinguish frequencies measured from the archive from qualitative observations.
-
-### 5. The Person Behind the Work
-
-Explore the user's life outside professional achievement: relationships, family, creativity, hobbies, curiosity, wellbeing, money, belonging, and the experiences that made life meaningful. Examine what brought energy, what drained it, and what received too little attention. Use only supported details.
-
-### 6. The Honest Scorecard
-
-Distinguish what the user did genuinely well, what they could have handled better, and what they did poorly. Ground each in examples and context, including consequences when known. Do not convert every weakness into praise.
-
-### 7. The Unfinished
-
-Revisit important threads and classify them as resolved, ongoing, abandoned, or unclear based on available evidence. Identify what might no longer deserve attention. Not everything unfinished needs to be completed.
-
-### 8. What to Carry Forward
-
-Offer a thoughtful, prioritized list of what to continue, stop, and begin in the next year. Explain why each recommendation follows from the user's actual experiences. Include non-work priorities and leave space for exploration, joy, and rest.
-
-### 9. A Letter to My Future Self
-
-Conclude with a personal reflection addressed to the user: what stands out, what they might be overlooking, and what they might want to remember. End with one meaningful question to carry into the next year.
-
-## Present the Wrapped
-
-- Use bold, memorable chapter titles, short cards, and snapshots punctuated by deeper reflection. Alternate highlights and lowlights rather than saving everything difficult for one chapter.
-- Where the evidence supports it, use meaningful statistics, timelines, contrasts, and recurring themes. Never invent rankings, percentages, personality types, or numerical emotional scores.
-- If the environment supports rich visuals, create an original editorial layout with expressive typography, color, and a readable visual hierarchy. Otherwise, make the experience work in Markdown.
-- Use the user's preferred language. Keep the writing thoughtful, intimate, simple, and understated. Avoid corporate jargon, motivational clichés, forced positivity, and repetition.
-- Deliver the review itself, not just an outline or a list of generic reflection questions.
+- Use a chart only if it represents actual measured data or explicitly labelled qualitative comparisons. Do not draw a numerical emotional trajectory from sparse messages or call frequency a proxy for importance.
+- Distinguish professional milestones from personal growth without forcing equal coverage where evidence is missing. Give both meaningful visual presence whenever possible.
+- Use short, memorable headlines and direct language in the user's preferred language. Avoid ornamental badges, generic stock imagery, motivational clichés, and duplicated explanations.
+- Deliver the experience itself, not just an outline, instructions for generating visuals, or a list of questions.
 
 The goal is not to make the user feel good about their year. It is to help them see it clearly.
